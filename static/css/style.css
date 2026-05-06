@@ -1,0 +1,16 @@
+body{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    font-family:Arial;
+}
+
+.container{
+    margin-top:20px;
+}
+
+img{
+    width:80%;
+    border:5px solid cyan;
+    border-radius:20px;
+}
